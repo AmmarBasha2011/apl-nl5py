@@ -1,20 +1,20 @@
 {
-  "name": "nl5py",
-  "package": "nl5py",
-  "version": "1.0.0",
-  "title": "مكتبة nl5py — مكتبة nl5py للغة APL للغة APL",
-  "description": "مكتبة nl5py للغة APL. كلمات عربية للغة APL تلف حزمة nl5py.",
-  "entry": "nl5py_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "nl5py"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "nl5py"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-nl5py"
+ "name": "nl5py",
+ "package": "nl5py",
+ "version": "1.0.0",
+ "title": "مكتبة nl5py للغة APL",
+ "description": "مكتبة nl5py للغة APL. كلمات عربية للغة APL تلف حزمة nl5py.",
+ "entry": "nl5py_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "nl5py"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "nl5py"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-nl5py"
 }
